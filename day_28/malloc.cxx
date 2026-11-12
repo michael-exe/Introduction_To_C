@@ -30,7 +30,7 @@ int main(){
             printf("Memory cannot be allocated");
             return 0;
         }
-
+s
         free(ptr);
 
         printf("ENTER THE INPUT VALUS: \n");
