@@ -21,7 +21,7 @@ int main(){
 
 
 
-        free(ptr);//freeing the allocated memory lock to avoid memory leakage
+        
 
  printf("Enter the CGPA of student: ");
 for(int i = 0;i < entr; ++i){
@@ -46,12 +46,14 @@ ptr = (float*) realloc(ptr,entr * sizeof(float));
 
 //new inputs
 for(int i = 0; i < entr; ++i){
-scanf("%f", &ptr[i]);
+scanf("%f", &ptr[i]  );
 }
 
 //new inputs printout 
   for(int i = 0; i < entr; ++i){
         printf("%.2lf\n", *(ptr + i));}
+
+        
 free(ptr);//freeing the allocated memory lock to avoid memory leakage
     return 0;
 }
