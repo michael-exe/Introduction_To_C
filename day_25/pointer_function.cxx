@@ -1,4 +1,4 @@
-/*A function that accpets a pointer as an argument and
+    /*A function that accpets a pointer as an argument and
 change the value pointed by the pointer
 
 NOTE TO UNDERSTAND THIS CODE START FROM INT MAIN FUNCTION AND FOLLOW THE COMPILATION PIPELINE

@@ -13,7 +13,7 @@ int main()
 int arr[2][3] ={ {1,3,5} , {2,4,6} };
 //the array above can be thought of as a table with two rows(arrays) and three columns(its elements)
 
-/*to access theelements in the multidimensionl array
+/*to access theelements in the multg++idimensionl array
 The first specifies the array, the second specifies which element of the array to be accessed*/
 
 printf("%d\n", arr[0][0]);// in this case we are accessing the first element of the first array in the array 'arr' which is 1 in this case
